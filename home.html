@@ -76,19 +76,52 @@
       gap: 20px;
     }
     .research-text {
-      flex: 2;
+      flex: 1;
       min-width: 250px;
     }
     .research-image {
       flex: 1;
       min-width: 250px;
     }
+    /*
     .research-image img {
       max-width: 100%;
       height: auto;
       border-radius: 8px;
       box-shadow: 0 4px 10px rgba(0,0,0,0.3);
     }
+    */
+    .research-cross {
+      flex: 1;
+      min-width: 300px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+    .cross-tile {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      min-height: 80px;
+      padding: 12px 8px;
+      border: 2px solid blueviolet;
+      border-radius: 10px;
+      background: #faf7ff;
+      color: blueviolet;
+      font-weight: bold;
+      font-size: 0.95rem;
+      text-decoration: none;
+      transition: 0.2s;
+    }
+    .cross-tile:hover {
+      background: blueviolet;
+      color: white;
+    }
+    .tile-top    { grid-column: 2; grid-row: 1; }
+    .tile-left   { grid-column: 1; grid-row: 2; }
+    .tile-right  { grid-column: 3; grid-row: 2; }
+    .tile-bottom { grid-column: 2; grid-row: 3; }
 
     /* CV */
     #cv {
@@ -192,6 +225,8 @@
       .research-container { flex-direction: column; }
       .cv-grid { grid-template-columns: 1fr; }
       .poem-gallery img { width: 100%; max-width: 320px; }
+      .research-cross { grid-template-columns: 1fr; }
+      .cross-tile { grid-column: auto; grid-row: auto; }
     }
   </style>
 </head>
@@ -220,8 +255,11 @@
           polarisation properties of X-ray binaries using a mix of traditional astronomy and modern machine learning methods. 
         </p>
       </div>
-      <div class="research-image">
-        <img src="XRB.png" alt="Research illustration">
+      <div class="research-cross">
+        <a class="cross-tile tile-top" href="research.html#timing">Timing the X-ray Binaries</a>
+        <a class="cross-tile tile-left" href="research.html#polarimetry">Geometry in Polarised Light</a>
+        <a class="cross-tile tile-right" href="research.html#ml">Machine Learning the X-ray Sky</a>
+        <a class="cross-tile tile-bottom" href="research.html#industry">From Stars to Healthcare</a>
       </div>
     </div>
   </section>
