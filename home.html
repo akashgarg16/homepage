@@ -105,23 +105,23 @@
       text-align: center;
       min-height: 80px;
       padding: 12px 8px;
-      border: 2px solid blueviolet;
+      border: 2px solid var(--c);
       border-radius: 10px;
-      background: #faf7ff;
-      color: blueviolet;
+      background: var(--bg);
+      color: var(--c);
       font-weight: bold;
       font-size: 0.95rem;
       text-decoration: none;
       transition: 0.2s;
     }
     .cross-tile:hover {
-      background: blueviolet;
+      background: var(--c);
       color: white;
     }
-    .tile-top    { grid-column: 2; grid-row: 1; }
-    .tile-left   { grid-column: 1; grid-row: 2; }
-    .tile-right  { grid-column: 3; grid-row: 2; }
-    .tile-bottom { grid-column: 2; grid-row: 3; }
+    .tile-top    { grid-column: 2; grid-row: 1; --c: #5b3fd1; --bg: #f1edff; }
+    .tile-left   { grid-column: 1; grid-row: 2; --c: #0f8b8d; --bg: #e8f7f7; }
+    .tile-right  { grid-column: 3; grid-row: 2; --c: #d9822b; --bg: #fff4e6; }
+    .tile-bottom { grid-column: 2; grid-row: 3; --c: #d6456b; --bg: #fdecf1; }
 
     /* CV */
     #cv {
@@ -247,13 +247,21 @@
     <div class="research-container">
       <div class="research-text">
         <p>
-          My research interests revolve around compact object systems, particularly black hole and neutron star
-          X-ray binaries (XBs). I focus on the properties of accretion flows around compact objects, examining the
-          geometry of the accretion disk and corona and on how these flows evolve during spectral state transitions. 
-          I am also interested in accretion-jet coupling, as well as the physical properties of the compact and companion
-          stars in X-ray transients. Towards my interests, I have been studying the spectral, temporal, and
-          polarisation properties of X-ray binaries using a mix of traditional astronomy and modern machine learning methods. 
+          I study black hole and neutron star X-ray binaries, with a focus on how matter accretes
+          onto the compact object and how these flows change during spectral state transitions.
+          My work runs along four themes:
         </p>
+        <p>
+          <b>Timing the X-ray Binaries:</b> using rapid variability, such as QPOs, to probe the
+          structure of the inner accretion flow.<br>
+          <b>Geometry in Polarised Light:</b> using X-ray polarimetry to constrain the geometry of
+          the disk and corona.<br>
+          <b>Machine Learning the X-ray Sky:</b> applying ML and deep learning to classify sources
+          and characterise X-ray data.<br>
+          <b>From Stars to Healthcare:</b> taking the same AI methods into industry, working on
+          astronomical and healthcare data with Persistent Systems.
+        </p>
+        <p>Click on each tile to know more.</p>
       </div>
       <div class="research-cross">
         <a class="cross-tile tile-top" href="research.html#timing">Timing the X-ray Binaries</a>
