@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Akash Garg | Research</title>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', 'Times New Roman', Times, serif;
+      background: white;
+      color: #111;
+      line-height: 1.6;
+    }
+    header {
+      background: url("image3.jpg") no-repeat center center/cover;
+      height: 400px;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      position: relative;
+    }
+    header::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0,0,0,0.4);
+      z-index: 1;
+    }
+    header h1, nav {
+      position: relative;
+      z-index: 2;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 4rem;
+    }
+    nav {
+      margin-top: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+      font-size: 1.4rem;
+    }
+    nav a:hover {
+      color: #ffdd57;
+    }
+    section {
+      padding: 40px 15px;
+      max-width: 1100px;
+      margin: auto;
+      scroll-margin-top: 10px;
+    }
+
+    /* Theme sections: each takes the colour of its tile on the home page */
+    .theme h2 {
+      border-bottom: 2px solid var(--c);
+      padding-bottom: 5px;
+      font-size: 2rem;
+      color: var(--c);
+      margin-bottom: 5px;
+    }
+    .theme .subtitle {
+      margin: 0 0 20px 0;
+      font-style: italic;
+      color: #444;
+    }
+    .theme .content {
+      border-left: 4px solid var(--c);
+      background: var(--bg);
+      padding: 15px 20px;
+      border-radius: 0 8px 8px 0;
+      max-width: 800px;
+    }
+    .theme .content p {
+      margin: 0;
+    }
+    .theme figure {
+      margin: 20px 0 0 0;
+      max-width: 500px;
+    }
+    .theme figure img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+    .back {
+      display: inline-block;
+      margin-top: 15px;
+      color: var(--c);
+      font-weight: bold;
+      text-decoration: none;
+    }
+    .back:hover {
+      text-decoration: underline;
+    }
+
+    #timing     { --c: #5b3fd1; --bg: #f1edff; }
+    #polarimetry { --c: #0f8b8d; --bg: #e8f7f7; }
+    #ml         { --c: #d9822b; --bg: #fff4e6; }
+    #industry   { --c: #d6456b; --bg: #fdecf1; }
+
+    /* Responsive adjustments */
+    @media (max-width: 900px) {
+      header h1 { font-size: 3rem; }
+      nav a { font-size: 1.2rem; }
+    }
+    @media (max-width: 600px) {
+      header { height: 300px; padding: 10px; }
+      header h1 { font-size: 2.2rem; }
+      nav { flex-direction: column; gap: 10px; }
+      nav a { font-size: 1rem; }
+      .theme h2 { font-size: 1.6rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Akash Garg</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="home.html#research">Research</a>
+      <a href="home.html#cv">CV</a>
+      <a href="home.html#outreach">Outreach</a>
+      <a href="home.html#poems">Poems</a>
+    </nav>
+  </header>
+
+  <section id="timing" class="theme">
+    <h2>Timing the X-ray Binaries</h2>
+    <p class="subtitle">Timing properties and variability of X-ray binaries</p>
+    <div class="content">
+      <p>Details coming soon.</p>
+    </div>
+    <figure>
+      <img src="XRB.png" alt="Research illustration">
+    </figure>
+    <a class="back" href="home.html#research">Back to Research</a>
+  </section>
+
+  <section id="polarimetry" class="theme">
+    <h2>Geometry in Polarised Light</h2>
+    <p class="subtitle">X-ray polarimetry of compact objects</p>
+    <div class="content">
+      <p>Details coming soon.</p>
+    </div>
+    <a class="back" href="home.html#research">Back to Research</a>
+  </section>
+
+  <section id="ml" class="theme">
+    <h2>Machine Learning the X-ray Sky</h2>
+    <p class="subtitle">ML and deep learning in X-ray astronomy</p>
+    <div class="content">
+      <p>Details coming soon.</p>
+    </div>
+    <a class="back" href="home.html#research">Back to Research</a>
+  </section>
+
+  <section id="industry" class="theme">
+    <h2>From Stars to Healthcare</h2>
+    <p class="subtitle">AI in industry with Persistent Systems</p>
+    <div class="content">
+      <p>Details coming soon.</p>
+    </div>
+    <a class="back" href="home.html#research">Back to Research</a>
+  </section>
+</body>
+</html>
