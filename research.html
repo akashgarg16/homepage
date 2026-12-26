@@ -89,6 +89,22 @@
     .theme .content p {
       margin: 0;
     }
+    .paper-list {
+      margin: 15px 0 0;
+      padding-left: 24px;
+    }
+    .paper-list li + li {
+      margin-top: 14px;
+    }
+    .timing-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+      align-items: start;
+      gap: 28px;
+    }
+    .timing-layout figure {
+      margin: 0;
+    }
     .theme figure {
       margin: 20px 0 0 0;
       max-width: 500px;
@@ -119,6 +135,7 @@
     @media (max-width: 900px) {
       header h1 { font-size: 3rem; }
       nav a { font-size: 1.2rem; }
+      .timing-layout { grid-template-columns: 1fr; }
     }
     @media (max-width: 600px) {
       header { height: 300px; padding: 10px; }
@@ -144,12 +161,48 @@
   <section id="timing" class="theme">
     <h2>Timing the X-ray Binaries</h2>
     <p class="subtitle">Timing properties and variability of X-ray binaries</p>
+    <div class="timing-layout">
     <div class="content">
-      <p>Details coming soon.</p>
+      <p><strong>Research papers on timing models</strong></p>
+      <ul class="paper-list">
+        <li>
+          <strong>Bosco, M., Jithesh, V., Garg, A. &amp; Misra, R. (2026).</strong>
+          <a href="https://arxiv.org/abs/2611.39607">Energy Dependent Variability Properties of MAXI J1820+070 as Observed by NICER and AstroSat</a>.
+        </li>
+        <li>
+          <strong>Sharma, V., Misra, R., Yadav, J. S., Garg, A. &amp; Jain, P. (2025).</strong>
+          <a href="https://arxiv.org/abs/2512.21139">Evolution of the 2021 Outburst of GX 339-4 with AstroSat</a>.
+        </li>
+        <li>
+          <strong>Pradhan, A., Garg, A., Misra, R. &amp; Sarkar, B. (2025).</strong>
+          <a href="https://arxiv.org/abs/2508.07843">Probing the energy-dependent temporal nature of MAXI J1803-298 with AstroSat and NICER</a>.
+        </li>
+        <li>
+          <strong>Garg, A., Misra, R. &amp; Sen, S. (2025).</strong>
+          <a href="https://arxiv.org/abs/2507.12111">Quasi-Periodic Oscillations due to radiative feedback mechanism between the disc and corona</a>.
+        </li>
+        <li>
+          <strong>Tanenia, H., Garg, A., Misra, R. &amp; Sen, S. (2024).</strong>
+          <a href="https://arxiv.org/abs/2409.11875">Modelling the Energy-dependent broadband variability in the black-hole transient GX 339-4 using Astrosat and NICER</a>.
+        </li>
+        <li>
+          <strong>Husain, N., Garg, A., Misra, R. &amp; Sen, S. (2023).</strong>
+          <a href="https://arxiv.org/abs/2308.07036">Investigating the Energy-Dependent Temporal Nature of Black Hole Binary System H 1743-322</a>.
+        </li>
+        <li>
+          <strong>Garg, A., Misra, R. &amp; Sen, S. (2022).</strong>
+          <a href="https://arxiv.org/abs/2205.11899">On the energy dependence of the QPO phenomenon in the black hole system MAXI J1535-571</a>.
+        </li>
+        <li>
+          <strong>Garg, A., Misra, R. &amp; Sen, S. (2020).</strong>
+          <a href="https://arxiv.org/abs/2008.06468">Identifying the radiative components responsible for Quasi-Periodic Oscillations of black hole systems</a>.
+        </li>
+      </ul>
     </div>
     <figure>
       <img src="XRB.png" alt="Research illustration">
     </figure>
+    </div>
     <a class="back" href="home.html#research">Back to Research</a>
   </section>
 
@@ -157,7 +210,29 @@
     <h2>Geometry in Polarised Light</h2>
     <p class="subtitle">X-ray polarimetry of compact objects</p>
     <div class="content">
-      <p>Details coming soon.</p>
+      <p><strong>Research papers on polarisation</strong></p>
+      <ul class="paper-list">
+        <li>
+          <strong>Banerjee, A., Garg, A., Rawat, D., et al. (2025).</strong>
+          <a href="https://arxiv.org/abs/2504.12410">Contemporaneous X-ray and Optical Polarization of EHSP Blazar H 1426+428</a>.
+        </li>
+        <li>
+          <strong>Garg, A., Rawat, D. &amp; Méndez, M. (2023).</strong>
+          <a href="https://arxiv.org/abs/2309.06830">Unveiling the X-ray polarimetric properties of LMC X-3 with IXPE, NICER, and Swift/XRT</a>.
+        </li>
+        <li>
+          <strong>Rawat, D., Garg, A. &amp; Méndez, M. (2023).</strong>
+          <a href="https://arxiv.org/abs/2307.15347">Spectropolarimetric study of 4U 1630−47 in Steep Power law state with IXPE and NICER</a>.
+        </li>
+        <li>
+          <strong>Garg, A., Rawat, D., Bhargava, Y., Méndez, M. &amp; Bhattacharyya, S. (2023).</strong>
+          <a href="https://arxiv.org/abs/2304.00889">Flux-resolved Spectropolarimetric Evolution of the X-Ray Pulsar Hercules X-1 Using IXPE</a>.
+        </li>
+        <li>
+          <strong>Rawat, D., Garg, A. &amp; Méndez, M. (2023).</strong>
+          <a href="https://arxiv.org/abs/2303.02745">Detection of X-ray polarized emission and accretion-disk winds with IXPE and NICER in the black-hole X-ray binary 4U 1630−47</a>.
+        </li>
+      </ul>
     </div>
     <a class="back" href="home.html#research">Back to Research</a>
   </section>
@@ -166,7 +241,17 @@
     <h2>Machine Learning the X-ray Sky</h2>
     <p class="subtitle">ML and deep learning in X-ray astronomy</p>
     <div class="content">
-      <p>Details coming soon.</p>
+      <p><strong>Research papers on machine learning</strong></p>
+      <ul class="paper-list">
+        <li>
+          <strong>Misra, R., Garg, A., Kumar, A. &amp; Kembhavi, A. (2026).</strong>
+          <a href="https://arxiv.org/abs/2611.29471">On extracting Science information from a large data set of RXTE X-ray binary spectra using KDE technique</a>.
+        </li>
+        <li>
+          <strong>Garg, A., Kumar, A., Kembhavi, A., Misra, R., Kembhavi, A., Philip, N. S., Pattnaik, R. &amp; Watwe, S. (2026).</strong>
+          <a href="https://arxiv.org/abs/2601.18139">Neuro-Parametric Spectral Classification of Black Hole and Neutron Star X-ray Binary Systems</a>.
+        </li>
+      </ul>
     </div>
     <a class="back" href="home.html#research">Back to Research</a>
   </section>
